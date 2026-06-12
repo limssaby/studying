@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STUDYING | Banco de Questões</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="common.js"></script>
+    <script defer src="banco.js"></script>
+  </head>
+  <body data-page="banco">
+    <button id="sidebar-toggle" aria-label="Abrir menu">☰</button>
+    <aside class="sidebar">
+      <div class="logo">
+        STUDYING
+        <small>Ambiente de estudos organizado em módulos</small>
+      </div>
+      <ul class="menu">
+        <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+        <li><a href="banco.html" data-page="banco">Banco de Questões</a></li>
+        <li><a href="videoaulas.html" data-page="videoaulas">Videoaulas</a></li>
+        <li><a href="apostilas.html" data-page="apostilas">Apostilas</a></li>
+        <li><a href="resumos.html" data-page="resumos">Resumos</a></li>
+        <li><a href="cronograma.html" data-page="cronograma">Cronograma</a></li>
+        <li><a href="comunidade.html" data-page="comunidade">Comunidade</a></li>
+        <li><a href="cronometro.html" data-page="cronometro">Cronômetro</a></li>
+        <li><a href="config.html" data-page="config">Configurações</a></li>
+      </ul>
+    </aside>
+    <main class="main" id="main">
+      <header class="header">
+        <div class="header-left">
+          <span class="page-kicker"></span>
+          <h1 class="page-title" id="page-title">Banco de Questões</h1>
+          <p class="page-description" id="page-description"></p>
+        </div>
+        <a class="user-badge" href="index.html">Voltar ao painel</a>
+      </header>
+
+      <section class="card">
+        <div class="section-header">
+          <div>
+            <h2>Praticar por matéria</h2>
+            <p class="small-muted">Selecione uma matéria para carregar as questões.</p>
+          </div>
+        </div>
+
+        <select id="materia-select" class="input" style="max-width: 280px;">
+          <option value="">Selecione uma matéria</option>
+          <option value="matematica">Matemática</option>
+          <option value="biologia">Biologia</option>
+          <option value="quimica">Química</option>
+          <option value="fisica">Física</option>
+          <option value="portugues">Português</option>
+          <option value="historia">História</option>
+        </select>
+
+        <div id="questoes-container" class="stack" style="margin-top: 16px;"></div>
+      </section>
+    </main>
+  </body>
+</html>

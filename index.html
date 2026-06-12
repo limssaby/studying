@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STUDYING | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="common.js"></script>
+  </head>
+  <body data-page="dashboard">
+    <button id="sidebar-toggle" aria-label="Abrir menu">☰</button>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        STUDYING
+        <small>Ambiente de estudos organizado em módulos</small>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+          <li><a href="banco.html" data-page="banco">Banco de Questões</a></li>
+          <li><a href="videoaulas.html" data-page="videoaulas">Videoaulas</a></li>
+          <li><a href="apostilas.html" data-page="apostilas">Apostilas</a></li>
+          <li><a href="resumos.html" data-page="resumos">Resumos</a></li>
+          <li><a href="cronograma.html" data-page="cronograma">Cronograma</a></li>
+          <li><a href="comunidade.html" data-page="comunidade">Comunidade</a></li>
+          <li><a href="cronometro.html" data-page="cronometro">Cronômetro</a></li>
+          <li><a href="config.html" data-page="config">Configurações</a></li>
+        </ul>
+      </nav>
+      
+    </aside>
+    <main class="main" id="main">
+      <header class="header">
+        <div class="header-left">
+          <span class="page-kicker"></span>
+          <h1 class="page-title" id="page-title">Dashboard</h1>
+          <p class="page-description" id="page-description"></p>
+        </div>
+        <div class="stack" style="align-items: flex-end;">
+          <label class="search-bar">
+            <span>🔎</span>
+            <input type="search" placeholder="Buscar aulas, materiais e áreas..." />
+          </label>
+          <div class="user-badge"><a href="config.html" style="text-decoration: none;">Laura • Estudante</a></div>
+        </div>
+      </header>
+
+      <section class="banner">
+        <div>
+          <h2>Olá, Laura. Você tem 2 prioridades para hoje.</h2>
+          <p>
+            Revise seus materiais, acompanhe o cronograma e acesse cada área separadamente
+            pela sidebar ou abrindo os arquivos individuais da plataforma.
+          </p>
+        </div>
+        <a class="btn ghost-link" href="cronograma.html">Ver cronograma</a>
+      </section>
+
+      <div class="content-area">
+        <section class="left-content">
+          <article class="card">
+            <div class="section-header">
+              <div>
+                <h3>Visão geral</h3>
+                <p class="small-muted">Resumo rápido da sua rotina de estudos.</p>
+              </div>
+            </div>
+            <div class="stats-row">
+              <div class="metric-card">
+                <span class="small-muted">Tempo de estudo</span>
+                <strong>00:00:00</strong>
+              </div>
+              <div class="metric-card">
+                <span class="small-muted">Aulas da semana</span>
+                <strong>6</strong>
+              </div>
+              <div class="metric-card">
+                <span class="small-muted">Resumos disponíveis</span>
+                <strong>2</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="section-header">
+              <div>
+                <h3>Módulos disponíveis</h3>
+                <p class="small-muted">Cada item agora funciona como página independente.</p>
+              </div>
+            </div>
+            <div class="grid">
+              <a class="metric-card" href="banco.html">
+                <span class="small-muted">Praticar</span>
+                <strong>Banco</strong>
+              </a>
+              <a class="metric-card" href="apostilas.html">
+                <span class="small-muted">Organizar</span>
+                <strong>Apostilas</strong>
+              </a>
+              <a class="metric-card" href="resumos.html">
+                <span class="small-muted">Registrar</span>
+                <strong>Resumos</strong>
+              </a>
+              <a class="metric-card" href="cronometro.html">
+                <span class="small-muted">Foco</span>
+                <strong>Cronômetro</strong>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Professores vinculados</h3>
+            <div class="grid" style="margin-top: 14px;">
+              <div class="metric-card">
+                <span class="small-muted">Matemática</span>
+                <strong>Juliana Maria</strong>
+              </div>
+              <div class="metric-card">
+                <span class="small-muted">GSO</span>
+                <strong>Thiago Szozda</strong>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="right-sidebar">
+          <article class="card">
+            <h4>Calendário</h4>
+            <p class="small-muted">13:00 - Simulado</p>
+            <p class="small-muted">15:00 - Aula de Matemática</p>
+          </article>
+
+          <article class="card">
+            <h4>Frase do dia</h4>
+            <p class="small-muted">
+              Ninguém ignora tudo. Ninguém sabe tudo. Todos nós sabemos alguma coisa.
+              Todos nós ignoramos alguma coisa. Por isso aprendemos sempre.
+            </p>
+            <p class="small-muted" style="margin-top: 8px;">Paulo Freire</p>
+          </article>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

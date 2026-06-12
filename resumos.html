@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STUDYING | Resumos</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="common.js"></script>
+    <script defer src="resumos.js"></script>
+  </head>
+  <body data-page="resumos">
+    <button id="sidebar-toggle" aria-label="Abrir menu">☰</button>
+    <aside class="sidebar">
+      <div class="logo">
+        STUDYING
+        <small>Ambiente de estudos organizado em módulos</small>
+      </div>
+      <ul class="menu">
+        <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+        <li><a href="banco.html" data-page="banco">Banco de Questões</a></li>
+        <li><a href="videoaulas.html" data-page="videoaulas">Videoaulas</a></li>
+        <li><a href="apostilas.html" data-page="apostilas">Apostilas</a></li>
+        <li><a href="resumos.html" data-page="resumos">Resumos</a></li>
+        <li><a href="cronograma.html" data-page="cronograma">Cronograma</a></li>
+        <li><a href="comunidade.html" data-page="comunidade">Comunidade</a></li>
+        <li><a href="cronometro.html" data-page="cronometro">Cronômetro</a></li>
+        <li><a href="config.html" data-page="config">Configurações</a></li>
+      </ul>
+    </aside>
+    <main class="main" id="main">
+      <header class="header">
+        <div class="header-left">
+          <span class="page-kicker"></span>
+          <h1 class="page-title" id="page-title">Resumos</h1>
+          <p class="page-description" id="page-description"></p>
+        </div>
+        <a class="user-badge" href="index.html">Voltar ao painel</a>
+      </header>
+
+      <section class="card">
+        <div class="grid">
+          <article class="resumo-box">
+            <h4>Resumo - Fotossíntese</h4>
+            <p style="margin-top: 10px;">
+              A fotossíntese é o processo pelo qual plantas, algas e algumas bactérias convertem
+              energia luminosa em energia química, gerando glicose e oxigênio.
+            </p>
+          </article>
+          <article class="resumo-box">
+            <h4>Resumo - Derivadas</h4>
+            <p style="margin-top: 10px;">
+              A derivada representa a taxa de variação instantânea de uma função e é muito usada
+              em otimização, monotonia e aproximação linear.
+            </p>
+          </article>
+        </div>
+
+        <div class="card" style="margin-top: 18px;">
+          <h3>Seu resumo</h3>
+          <textarea id="meu-resumo" rows="7" placeholder="Escreva seu resumo aqui..."></textarea>
+          <div class="resumo-actions" style="margin-top: 12px;">
+            <button id="salvar-resumo" class="btn">Salvar resumo</button>
+            <button id="limpar-resumo" class="btn secondary">Limpar</button>
+          </div>
+          <div id="meu-resumo-salvo" style="margin-top: 16px;"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
